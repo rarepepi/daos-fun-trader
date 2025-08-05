@@ -1,0 +1,37 @@
+{
+  "name": "daos-fun-trader",
+  "version": "1.0.0",
+  "description": "Comprehensive examples for DAO treasury trading strategies using the DAOS API",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node index.ts",
+    "hedge-fund": "ts-node examples/hedge-fund-bot.ts",
+    "dca": "ts-node examples/dca-strategy.ts",
+    "limit-bot": "ts-node examples/limit-price-bot.ts",
+    "etf": "ts-node examples/etf-rebalancer.ts",
+    "momentum": "ts-node examples/momentum-trader.ts",
+    "arbitrage": "ts-node examples/arbitrage-bot.ts",
+    "yield": "ts-node examples/yield-optimizer.ts",
+    "market-maker": "ts-node examples/market-maker.ts"
+  },
+  "keywords": ["dao", "trading", "defi", "solana", "jupiter", "strategies", "automation"],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.7.0",
+  "dependencies": {
+    "@daos/trading-sdk": "^0.1.1",
+    "@solana/web3.js": "^1.98.2",
+    "dotenv": "^17.2.1",
+    "axios": "^1.7.7",
+    "node-cron": "^3.0.3",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2",
+    "@types/node": "^22.5.4",
+    "@types/node-cron": "^3.0.11"
+  }
+}
