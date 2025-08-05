@@ -19,12 +19,8 @@ npm install
 
 ## 2. Environment Setup
 
-Copy the example environment file:
-```bash
-cp .env.example .env
-```
+Create a `.env` file with your configuration:
 
-Edit `.env` and add your configuration:
 ```bash
 # Required
 DAO_MINT=your_dao_mint_address
@@ -50,106 +46,88 @@ DELEGATE_PRIVATE_KEY=base58_private_key_string
 
 ## 3. Verify Setup
 
-Test your configuration with a simple trade:
+Test your configuration:
 ```bash
 npm start
 ```
 
-This will run basic examples and verify your setup is working correctly.
+This runs basic examples and verifies your setup works correctly.
 
 ## 4. Choose Your Strategy
 
-Run any of the automated trading strategies:
+Run any automated trading strategy:
 
-### 🤖 Hedge Fund (Dip Buying)
+### 🤖 Hedge Fund Bot
 ```bash
 npm run hedge-fund
 ```
-Automatically buys dips when tokens fall below technical thresholds.
+Automatically buys dips using RSI indicators.
 
-### 📈 Dollar Cost Averaging
+### 📈 DCA Strategy
 ```bash
 npm run dca
 ```
-Systematically invests fixed amounts at regular intervals.
+Regular scheduled investments with dollar cost averaging.
 
-### 🎯 Limit Orders
+### 🎯 Limit Price Bot
 ```bash
 npm run limit-bot
 ```
-Advanced limit order system with take profit and stop loss.
+Execute trades when tokens hit target prices.
 
-### 🏦 ETF Rebalancing
+### 🏦 ETF Rebalancer
 ```bash
 npm run etf
 ```
-Maintains equal-weighted portfolio with automatic rebalancing.
+Equal-weighted portfolio with weekly rebalancing.
 
-### ⚡ Momentum Trading
+### ⚡ Momentum Trader
 ```bash
 npm run momentum
 ```
-Captures trends using technical indicators and momentum.
+Follow trends using moving averages and momentum indicators.
 
-### 🔄 Arbitrage
+### 🔄 Arbitrage Bot
 ```bash
 npm run arbitrage
 ```
-Detects and executes cross-DEX arbitrage opportunities.
+Detect and execute cross-DEX price differences.
 
-### 🌾 Yield Optimization
+### 🌾 Yield Optimizer
 ```bash
 npm run yield
 ```
-Automatically moves funds to highest yielding opportunities.
+Automatically move funds to highest APY opportunities.
 
-### 📊 Market Making
+### 📊 Market Maker
 ```bash
 npm run market-maker
 ```
-Provides liquidity and earns spreads between bid/ask.
-
-## 5. Monitor and Manage
-
-Each strategy creates log files and data files to track performance:
-- `*-history.json` - Trading history
-- `*-positions.json` - Current positions
-- `*-data.json` - Strategy-specific data
+Provide liquidity and earn bid/ask spreads.
 
 ## Common Issues
 
 ### "DELEGATE_NOT_AUTHORIZED"
-Your delegate wallet must be authorized in the DAO settings before it can trade.
+Your delegate wallet must be authorized in the DAO settings.
 
 ### "Invalid DELEGATE_PRIVATE_KEY format"
-Check that your private key is in the correct format (array or base58).
+Check your private key format (array or base58).
 
 ### "Insufficient balance"
-Ensure your DAO treasury has sufficient tokens for the intended trades.
+Ensure your DAO treasury has enough tokens for trades.
 
-### "Quote failed"
-Token pair may have insufficient liquidity or the token addresses may be incorrect.
+## Security Tips
 
-## Security Best Practices
-
-1. **Never share your private keys**
-2. **Start with small amounts** to test strategies
+1. **Never share private keys**
+2. **Start with small amounts**
 3. **Monitor positions regularly**
-4. **Set appropriate risk limits**
-5. **Keep your delegate wallet secure**
-
-## Getting Help
-
-- Check the troubleshooting section in each strategy's documentation
-- Review the error messages for specific guidance
-- Ensure your DAO delegate permissions are correctly configured
-- Verify you have sufficient SOL for transaction fees
+4. **Keep delegate wallet secure**
 
 ## Next Steps
 
-1. **Read strategy-specific documentation** in the `docs/` folder
-2. **Customize parameters** in your `.env` file
-3. **Set up monitoring** for your active strategies
-4. **Review performance** using the generated data files
+1. **Read documentation** in the `docs/` folder
+2. **Start with simple strategies** like DCA
+3. **Monitor performance** through console output
+4. **Scale up** gradually as you gain confidence
 
 Ready to start automated DAO treasury trading! 🚀

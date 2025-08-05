@@ -4,166 +4,149 @@ Choose the right trading strategy for your DAO's goals and risk tolerance.
 
 ## Strategy Overview
 
-| Strategy | Risk Level | Time Horizon | Capital Requirement | Automation Level |
-|----------|------------|--------------|--------------------|--------------------|
-| **Hedge Fund** | Medium | Short-term | Medium | High |
-| **DCA** | Low | Long-term | Low | High |
-| **Limit Orders** | Low-Medium | Any | Low | Medium |
-| **ETF Rebalancer** | Medium | Long-term | High | High |
-| **Momentum Trading** | High | Short-term | Medium | High |
-| **Arbitrage** | Low | Very Short | Low | Very High |
-| **Yield Optimizer** | Low-Medium | Medium-term | Medium | High |
-| **Market Maker** | Medium-High | Continuous | High | Very High |
+| Strategy | Risk Level | Best For | Capital Needed | Returns |
+|----------|------------|----------|----------------|---------|
+| **DCA** | Low | Steady accumulation | Any amount | Market average |
+| **Hedge Fund** | Medium | Dip buying | 1+ SOL | 10-30% |
+| **Limit Orders** | Low-Medium | Precise control | 0.1+ SOL | Variable |
+| **ETF Rebalancer** | Medium | Diversification | 5+ SOL | Balanced |
+| **Momentum** | High | Trend following | 2+ SOL | 15-50% |
+| **Arbitrage** | Low | Steady profits | 1+ SOL | 5-15% |
+| **Yield Optimizer** | Low-Medium | Passive income | 2+ SOL | 8-25% |
+| **Market Maker** | Medium-High | Advanced trading | 10+ SOL | 15-40% |
 
-## Detailed Comparison
+## Strategy Details
 
-### 🤖 Hedge Fund (Dip Buying)
-**Best for:** DAOs wanting to accumulate tokens during market dips
+### 📈 DCA (Dollar Cost Averaging)
+**Perfect for beginners**
+- **How it works:** Buys fixed amounts regularly
+- **Risk:** Very low (averaging reduces volatility)
+- **Time:** Set and forget
+- **Best when:** You want steady, long-term growth
+
+### 🤖 Hedge Fund Bot
+**Good for active management**
+- **How it works:** Buys dips using RSI indicators
 - **Risk:** Medium (technical analysis based)
-- **Returns:** Moderate to high during volatile markets
-- **Capital:** Can start with 1-10 SOL
-- **Maintenance:** Low (fully automated)
-- **Pros:** Systematic dip buying, risk management
-- **Cons:** May miss trends, requires volatile markets
+- **Time:** Fully automated
+- **Best when:** Markets are volatile
 
-### 📈 Dollar Cost Averaging (DCA)
-**Best for:** DAOs wanting steady, long-term accumulation
-- **Risk:** Low (averaging effect reduces volatility)
-- **Returns:** Market average over time
-- **Capital:** Any amount ($50-1000+ per period)
-- **Maintenance:** Very low (set and forget)
-- **Pros:** Simple, reduces timing risk, steady accumulation
-- **Cons:** May buy during extended downtrends
-
-### 🎯 Limit Order Bot
-**Best for:** DAOs wanting precise entry/exit control
-- **Risk:** Low to medium (user-controlled)
-- **Returns:** Depends on order strategy
-- **Capital:** Flexible (minimum 0.1 SOL per order)
-- **Maintenance:** Medium (order management)
-- **Pros:** Precise control, take profit/stop loss
-- **Cons:** Requires market knowledge, manual setup
+### 🎯 Limit Price Bot
+**For precise control**
+- **How it works:** Executes trades at target prices
+- **Risk:** Low to medium (you control entry/exit)
+- **Time:** Set orders and wait
+- **Best when:** You have specific price targets
 
 ### 🏦 ETF Rebalancer
-**Best for:** DAOs wanting diversified exposure to multiple tokens
-- **Risk:** Medium (diversification reduces single-token risk)
-- **Returns:** Weighted average of token performance
-- **Capital:** High (10+ SOL recommended)
-- **Maintenance:** Low (weekly rebalancing)
-- **Pros:** Diversification, systematic rebalancing
-- **Cons:** May underperform concentrated bets
+**For diversification**
+- **How it works:** Maintains equal weights across tokens
+- **Risk:** Medium (diversified across tokens)
+- **Time:** Weekly rebalancing
+- **Best when:** You want broad exposure
 
-### ⚡ Momentum Trading
-**Best for:** DAOs wanting to capture trending tokens
-- **Risk:** High (trend following can whipsaw)
-- **Returns:** High during trending markets
-- **Capital:** Medium (5+ SOL recommended)
-- **Maintenance:** Low (algorithmic signals)
-- **Pros:** Captures strong trends, technical analysis
-- **Cons:** Whipsaws in sideways markets, higher risk
+### ⚡ Momentum Trader
+**For trend followers**
+- **How it works:** Buys rising trends, sells falling ones
+- **Risk:** High (can whipsaw in sideways markets)
+- **Time:** Continuous monitoring
+- **Best when:** Markets are trending strongly
 
 ### 🔄 Arbitrage Bot
-**Best for:** DAOs wanting low-risk, consistent returns
-- **Risk:** Low (price differences are temporary)
-- **Returns:** Low but consistent (1-5% per month)
-- **Capital:** Low (can start with 1 SOL)
-- **Maintenance:** Very low (fully automated)
-- **Pros:** Market-neutral, consistent profits
-- **Cons:** Lower returns, requires fast execution
+**For steady returns**
+- **How it works:** Exploits price differences between DEXes
+- **Risk:** Low (temporary price gaps)
+- **Time:** Fully automated
+- **Best when:** You want consistent, low-risk profits
 
 ### 🌾 Yield Optimizer
-**Best for:** DAOs wanting to maximize DeFi yields
-- **Risk:** Low to medium (protocol risk)
-- **Returns:** Optimized DeFi yields (5-20% APY)
-- **Capital:** Medium (5+ SOL recommended)
-- **Maintenance:** Low (automated optimization)
-- **Pros:** Maximizes passive income, diversified protocols
-- **Cons:** Smart contract risk, lower liquidity
+**For passive income**
+- **How it works:** Moves funds to highest APY protocols
+- **Risk:** Low-medium (smart contract risk)
+- **Time:** Automated optimization
+- **Best when:** You want to maximize DeFi yields
 
 ### 📊 Market Maker
-**Best for:** Advanced DAOs wanting to provide liquidity
-- **Risk:** Medium to high (inventory risk)
-- **Returns:** Steady spreads (10-30% APY potential)
-- **Capital:** High (20+ SOL recommended)
-- **Maintenance:** Medium (risk monitoring)
-- **Pros:** Steady income, helps ecosystem
-- **Cons:** Complex, inventory risk, requires monitoring
+**For advanced users**
+- **How it works:** Places buy/sell orders around market price
+- **Risk:** Medium-high (inventory risk)
+- **Time:** Continuous operation
+- **Best when:** You understand market making dynamics
 
-## Choosing Your Strategy
+## Recommended Combinations
 
-### Conservative DAOs
-**Recommended:** DCA + Yield Optimizer
-- Start with DCA for steady accumulation
-- Add yield optimization for passive income
-- Low risk, steady returns
+### Conservative DAO (Low Risk)
+```
+70% DCA Strategy
+20% Yield Optimizer  
+10% Arbitrage Bot
+```
 
-### Moderate Risk DAOs
-**Recommended:** ETF Rebalancer + Hedge Fund
-- ETF for diversified base exposure
-- Hedge fund for opportunistic dip buying
-- Balanced risk/return profile
+### Balanced DAO (Medium Risk)
+```
+40% ETF Rebalancer
+30% DCA Strategy
+20% Hedge Fund Bot
+10% Arbitrage Bot
+```
 
-### Aggressive DAOs
-**Recommended:** Momentum + Arbitrage + Market Making
-- Momentum for trend capture
-- Arbitrage for steady base returns
-- Market making for advanced strategies
-- Higher returns, higher complexity
+### Aggressive DAO (High Risk)
+```
+30% Momentum Trader
+25% ETF Rebalancer
+20% Market Maker
+15% Hedge Fund Bot
+10% Arbitrage Bot
+```
 
-### Large Treasury DAOs
-**Recommended:** Multiple strategies
-- Allocate portions to different strategies
-- Diversify across risk levels
-- Example: 40% ETF, 30% DCA, 20% Yield, 10% Arbitrage
+## Getting Started Path
+
+### Week 1-2: Learn the Basics
+1. Start with **DCA Strategy** (safest)
+2. Test with small amounts (0.1-1 SOL)
+3. Learn how `trader.trade()` works
+
+### Week 3-4: Add Complexity  
+1. Add **Arbitrage Bot** (low risk, steady returns)
+2. Try **Hedge Fund Bot** (medium risk)
+3. Monitor performance daily
+
+### Month 2+: Advanced Strategies
+1. Implement **ETF Rebalancer** for diversification
+2. Test **Momentum Trading** in trending markets
+3. Consider **Market Making** if you have large capital
 
 ## Risk Management
 
 ### Position Sizing
-- **Conservative:** 5-10% of treasury per strategy
-- **Moderate:** 10-25% of treasury per strategy
-- **Aggressive:** 25-50% of treasury per strategy
+- **Conservative:** 5-15% of treasury per strategy
+- **Moderate:** 15-30% of treasury per strategy  
+- **Aggressive:** 30-50% of treasury per strategy
 
-### Diversification
-- Never put all funds in one strategy
-- Spread across different time horizons
-- Mix active and passive strategies
+### Essential Rules
+1. **Start small** - Test with minimal amounts first
+2. **Diversify** - Never put everything in one strategy
+3. **Monitor** - Check positions daily
+4. **Learn** - Understand each strategy before scaling up
 
-### Monitoring
-- **Daily:** Check active positions
-- **Weekly:** Review performance metrics
-- **Monthly:** Rebalance allocations
+## Strategy Selection Quiz
 
-## Performance Expectations
+**What's your primary goal?**
+- Steady growth → **DCA Strategy**
+- Buy market dips → **Hedge Fund Bot**
+- Maximize yields → **Yield Optimizer**
+- Follow trends → **Momentum Trader**
+- Steady profits → **Arbitrage Bot**
+- Diversification → **ETF Rebalancer**
 
-### Realistic Annual Returns by Strategy
-- **DCA:** 5-15% (market dependent)
-- **Hedge Fund:** 10-30% (skill dependent)
-- **ETF:** 8-20% (market dependent)
-- **Momentum:** 15-50% (high variance)
-- **Arbitrage:** 5-15% (consistent)
-- **Yield:** 8-25% (protocol dependent)
-- **Market Making:** 15-40% (skill dependent)
+**What's your risk tolerance?**
+- Low → DCA, Arbitrage, Yield Optimizer
+- Medium → ETF Rebalancer, Hedge Fund Bot
+- High → Momentum Trader, Market Maker
 
-### Risk-Adjusted Returns (Sharpe Ratio)
-- **Best:** Arbitrage, DCA, Yield Optimizer
-- **Good:** ETF Rebalancer, Hedge Fund
-- **Variable:** Momentum, Market Making, Limit Orders
+**How much capital do you have?**
+- Under 2 SOL → DCA, Arbitrage
+- 2-10 SOL → Add Hedge Fund, Momentum
+- 10+ SOL → Add ETF, Market Maker
 
-## Getting Started Recommendations
-
-### Beginner DAOs
-1. Start with **DCA** (simplest, lowest risk)
-2. Add **Yield Optimizer** once comfortable
-3. Consider **Hedge Fund** for more active management
-
-### Intermediate DAOs
-1. Implement **ETF Rebalancer** for core holdings
-2. Add **Arbitrage Bot** for steady returns
-3. Use **Limit Orders** for tactical trades
-
-### Advanced DAOs
-1. Deploy **Market Making** for steady income
-2. Use **Momentum Trading** for trend capture
-3. Combine multiple strategies with proper allocation
-
-Remember: Start small, test thoroughly, and gradually increase exposure as you gain confidence with each strategy.
+Start simple, learn the patterns, then scale up! 🚀

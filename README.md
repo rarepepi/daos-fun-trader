@@ -148,16 +148,11 @@ Ensure your delegate wallet is authorized for the DAO before running any strateg
 
 ## 📚 Documentation
 
-Each strategy has detailed documentation in the `docs/` folder:
+Complete guides for getting started and maximizing your trading strategies:
 
-- [Hedge Fund Strategy](docs/hedge-fund.md)
-- [DCA Strategy](docs/dca-strategy.md)
-- [Limit Order Bot](docs/limit-bot.md)
-- [ETF Rebalancer](docs/etf-rebalancer.md)
-- [Momentum Trading](docs/momentum-trader.md)
-- [Arbitrage Bot](docs/arbitrage-bot.md)
-- [Yield Optimizer](docs/yield-optimizer.md)
-- [Market Maker](docs/market-maker.md)
+- [Quick Start Guide](docs/quick-start.md) - Get up and running in minutes
+- [Strategy Comparison](docs/strategy-comparison.md) - Choose the right strategy for your DAO
+- [Advanced Usage](docs/advanced-usage.md) - Multi-strategy setups and optimization
 
 ## 🚀 Quick Start
 
@@ -230,9 +225,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 🆘 Support
 
-- [GitHub Issues](https://github.com/your-repo/issues)
 - [DAOS Documentation](https://docs.daos.fun)
-- [Discord Community](https://discord.gg/daos)
+- [Discord Community](https://discord.gg/daosdotfun)
 
 ---
 
